@@ -87,5 +87,7 @@ Principi:
 - Nessuno spazio bianco prima di `</h1>` nella hero, altrimenti il cursore si stacca dal punto finale. Il punto è in `<span class="hero-dot">` con margine negativo perché in Plus Jakarta Sans ha molto spazio a sinistra
 
 ## SEO e anteprima social
-- Dominio: `https://antoniopicardi.it/` (registrato su Register.it, collegato a Netlify; usato in `og:url`, `og:image`, `link rel="canonical"` e scritto in basso a destra in `og-image.png`). Il vecchio indirizzo `antonio-picardi.netlify.app` resta attivo
+- Dominio: `https://antoniopicardi.it/` (registrato su Register.it, collegato a Netlify; usato in `og:url`, `og:image`, `link rel="canonical"` e scritto in basso a destra in `og-image.png`). Il vecchio indirizzo `antonio-picardi.netlify.app` fa redirect 301 al dominio
+- Obiettivo SEO: comparire in cima per il nome (anche "Antonio Picardi sviluppatore/programmatore"). La SEO locale (es. "programmatore Pontedera") è stata scartata dall'utente: niente città nei testi
+- `public/robots.txt` + `public/sitemap.xml` (aggiornare `lastmod` quando cambiano i contenuti), JSON-LD `Person` in `<head>` con `sameAs` LinkedIn/GitHub (allineati ai link del sito), redirect 301 da `antonio-picardi.netlify.app` in `netlify.toml`. Niente redirect catch-all a `index.html`: le pagine inesistenti devono dare 404
 - Immagine anteprima: `public/og-image.png` (1200×630, stesso stile e font del sito). Se cambiano titolo della hero o font va rigenerata

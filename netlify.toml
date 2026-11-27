@@ -2,7 +2,9 @@
   command   = "npm run build"
   publish   = "dist"
 
+# Il vecchio indirizzo Netlify porta al dominio: Google indicizza una sola versione del sito
 [[redirects]]
-  from   = "/*"
-  to     = "/index.html"
-  status = 200
+  from   = "https://antonio-picardi.netlify.app/*"
+  to     = "https://antoniopicardi.it/:splat"
+  status = 301
+  force  = true
